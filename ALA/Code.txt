@@ -1,0 +1,7 @@
+# Plot temperature vectors for both days
+fig, ax = plt.subplots(1, 1, figsize = (6, 4))
+ax.plot(t1, color = 'red', marker = '*')
+ax.plot(t2, color = 'blue', marker = '*')
+ax.set_xlabel('Hour')
+ax.set_ylabel('Temperature (C)')
+ax.set_title('Temperature (C) in San Francisco for 2012-10-02 and 2012-12-02')
